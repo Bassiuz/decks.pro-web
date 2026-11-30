@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>decks.pro · Prepared like a pro, with your head free for the game</title>
+<meta name="description" content="Small, free tools for competitive card players. Each one settles one question in the minutes between tournament rounds.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="assets/logo/symbol.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/SofiaSansExtraCondensed-Italic.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="assets/fonts/SofiaSans.ttf" as="font" type="font/ttf" crossorigin>
+<script>document.documentElement.classList.add('js')</script>
+<script src="theme.js"></script>
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+
+<a class="skip" href="#night">Skip to the tools</a>
+
+<header class="bar">
+  <a class="bar__home" href="#top" aria-label="decks.pro, back to the top">
+    <img class="bar__logo" src="assets/logo/horizontal.svg" data-night="assets/logo/horizontal-on-navy.svg" width="148" height="42" alt="decks.pro">
+    <img class="bar__symbol" src="assets/logo/symbol.svg" data-night="assets/logo/symbol-on-navy.svg" width="40" height="40" alt="">
+  </a>
+  <nav class="order" aria-label="The six tools">
+    <ol>
+      <li><a href="#night" data-stop="night"><span class="no" aria-hidden="true">SB</span><span class="order__when">Sideboard</span></a></li>
+      <li><a href="#call" data-stop="call"><span class="no" aria-hidden="true">CD</span><span class="order__when">Can I Draw?</span></a></li>
+      <li><a href="#room" data-stop="room"><span class="no" aria-hidden="true">SC</span><span class="order__when">Scout</span></a></li>
+      <li><a href="#pool" data-stop="pool"><span class="no" aria-hidden="true">SE</span><span class="order__when">Sealed</span></a></li>
+      <li><a href="#rcq" data-stop="rcq"><span class="no" aria-hidden="true">RQ</span><span class="order__when">RCQ Locator</span></a></li>
+      <li><a href="#sunday" data-stop="sunday"><span class="no" aria-hidden="true">FD</span><span class="order__when">Fantasy Draft</span></a></li>
+    </ol>
+  </nav>
+  <div class="progress" aria-hidden="true"></div>
+</header>
+
+<main id="top">
+
+  <!-- Hero: the games, as a hand you can play with -->
+  <section class="hero">
+    <div class="stripes" aria-hidden="true"></div>
+    <div class="hero__copy">
+      <h1 class="loud hero__title">Prepared<br>like a pro.</h1>
+      <p class="hero__lede">Small, free tools for card tournaments. Each settles one question between rounds, so your head stays free for the game.</p>
+      <a class="btn" href="tools/"><span>See all six tools</span></a>
+    </div>
+    <div class="hero__hand">
+      <button type="button" class="fan" aria-label="Cut the deck: put the top card at the back">
+        <img data-game="Lorcana" src="assets/backs/lor.webp" alt="" width="240" height="335">
+        <img data-game="Flesh and Blood" src="assets/backs/fab.webp" alt="" width="240" height="335">
+        <img data-game="One Piece" src="assets/backs/op.webp" alt="" width="240" height="335">
+        <img data-game="Pokémon" src="assets/backs/pkm.webp" alt="" width="240" height="335">
+        <img data-game="Magic: The Gathering" src="assets/backs/mtg.webp" alt="" width="240" height="335">
+      </button>
+      <p class="fan__cap" aria-live="polite"><b data-top>Magic: The Gathering</b> on top.<span class="fan__hint"> Tap to cut.</span></p>
+    </div>
+  </section>
+
+  <!-- 1 · Sideboard: drag the night's notes into one sheet -->
+  <section id="night" class="sec night" data-stop-section="night">
+    <div class="wrap split">
+      <div class="tool" data-in>
+        <h2 class="loud head">The night before.</h2>
+        <p class="tool__id"><span class="no" aria-hidden="true">SB</span><span class="loud tool__name">Sideboard</span></p>
+        <p class="tool__line">The plan for every matchup, on one printed sheet.</p>
+        <p class="tool__body">In and out for each matchup, on the play and on the draw. Print it, put it in the deck box, go to sleep.</p>
+        <a class="btn" href="https://bassiuz.github.io/sideboard-web.decks.pro/"><span>Open Sideboard</span></a>
+      </div>
+
+      <div class="wipe" data-in style="--x: 30">
+        <div class="wipe__notes" aria-hidden="true">
+          <p class="notes__meta">Notes · 23:41</p>
+          <p>vs aggro: −2 slow removal, +2 cheap blockers? ask Tim</p>
+          <p><s>vs control: keep the four-drops in</s> only on the draw??</p>
+          <p>vs ramp: everything in. or nothing. check tomorrow</p>
+          <p>vs the combo deck: ?</p>
+          <p class="notes__late">00:12 wait, which list did I register</p>
+        </div>
+        <div class="wipe__sheet">
+          <div class="sb__top">
+            <p class="loud">Jund vs RCQ Utrecht</p>
+            <div class="seg" role="group" aria-label="Show the plan for">
+              <button type="button" data-side="play" aria-pressed="true">On the play</button>
+              <button type="button" data-side="draw" aria-pressed="false">On the draw</button>
+            </div>
+          </div>
+          <div class="mu">
+            <p class="loud mu__t">vs Boros Energy · 22%</p>
+            <dl><div><dt>In</dt><dd>+2 Fatal Push<br>+1 Obsidian Charmaw</dd></div><div><dt>Out</dt><dd>−3 Thoughtseize</dd></div></dl>
+          </div>
+          <div class="mu">
+            <p class="loud mu__t">vs Living End · 9%</p>
+            <dl><div><dt>In</dt><dd>+2 Leyline of the Void<br>+2 Duress</dd></div><div><dt>Out</dt><dd data-play="−2 Lightning Bolt<br>−2 Tarmogoyf" data-draw="−1 Lightning Bolt<br>−3 Tarmogoyf">−2 Lightning Bolt<br>−2 Tarmogoyf</dd></div></dl>
+          </div>
+          <div class="mu">
+            <p class="loud mu__t">vs Amulet Titan · 8%</p>
+            <dl><div><dt>In</dt><dd>+2 Blood Moon</dd></div><div><dt>Out</dt><dd>−2 Lightning Bolt</dd></div></dl>
+          </div>
+        </div>
+        <span class="wipe__handle" aria-hidden="true"></span>
+        <label class="sr" for="wipe">Clean up the notes</label>
+        <input id="wipe" class="wipe__range" type="range" min="0" max="100" value="30">
+        <p class="wipe__hint">Drag to clean up the notes</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2 · Can I Draw? -->
+  <section id="call" class="sec call" data-stop-section="call" aria-labelledby="call-t">
+    <div class="wrap call__grid">
+      <div class="call__left" data-in>
+        <h2 class="loud head call__round">Round 9.</h2>
+        <p class="call__lede">Standings are up. Pairings in six minutes. Pick your points.</p>
+        <p class="tool__id"><span class="no" aria-hidden="true">CD</span><span class="loud tool__name" id="call-t">Can I Draw?</span></p>
+        <p class="tool__line">Last-round maths from a screenshot of the standings.</p>
+
+        <fieldset class="points">
+          <legend>Your points before round 9</legend>
+          <div class="points__set">
+            <button type="button" data-p="16" aria-pressed="true">16</button>
+            <button type="button" data-p="17" aria-pressed="false">17</button>
+            <button type="button" data-p="18" aria-pressed="false">18</button>
+            <button type="button" data-p="19" aria-pressed="false">19</button>
+          </div>
+        </fieldset>
+
+        <div class="verdict" aria-live="polite">
+          <p class="loud verdict__call" data-v="call">A draw is not enough.</p>
+          <p class="loud verdict__sub" data-v="sub">Play it.</p>
+          <p class="verdict__why" data-v="why">A draw puts you on 17. Eleven players can still win past that, and only seven places fit above you.</p>
+        </div>
+        <p class="call__note">Demo standings. Worst case: every other player wins their last match.</p>
+        <a class="btn btn--line" href="https://bassiuz.github.io/can-i-draw-web.decks.pro/"><span>Open Can I Draw?</span></a>
+      </div>
+
+      <div class="call__right" data-in>
+        <table class="standings">
+          <caption class="sr">Standings before round 9, demo data</caption>
+          <thead><tr><th scope="col" class="num">#</th><th scope="col">Player</th><th scope="col" class="num">Pts</th><th scope="col" class="num">If they win</th></tr></thead>
+          <tbody data-standings></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3 · Scout: log the last open table -->
+  <section id="room" class="sec room" data-stop-section="room">
+    <div class="wrap">
+      <div class="split split--top">
+        <div class="tool" data-in>
+          <h2 class="loud head">Walk the room.</h2>
+          <p class="tool__id"><span class="no" aria-hidden="true">SC</span><span class="loud tool__name">Scout</span></p>
+          <p class="tool__line">The field, logged by your team as it walks the room.</p>
+          <a class="btn" href="https://bassiuz.github.io/mtg-scout-web.decks.pro/"><span>Open Scout</span></a>
+        </div>
+        <div data-in>
+          <p class="room__count"><b data-logged>5</b> of 6 tables logged</p>
+          <div class="tables">
+            <article class="table-log"><h3 class="loud">Table 1</h3><p>Aggro <span>vs</span> Ramp</p><p class="by">logged by Noor</p></article>
+            <article class="table-log"><h3 class="loud">Table 2</h3><p>Control <span>vs</span> Aggro</p><p class="by">logged by Tim</p></article>
+            <article class="table-log"><h3 class="loud">Table 3</h3><p>Combo <span>vs</span> Midrange</p><p class="by">logged by Sam</p></article>
+            <article class="table-log"><h3 class="loud">Table 4</h3><p>Tempo <span>vs</span> Aggro</p><p class="by">logged by Noor, Tim and Sam</p></article>
+            <article class="table-log"><h3 class="loud">Table 5</h3><p>Ramp <span>vs</span> Control</p><p class="by">logged by Noor</p></article>
+            <article class="table-log table-log--open" data-open>
+              <h3 class="loud">Table 6</h3>
+              <p>Midrange <span>vs</span> <b data-pick>?</b></p>
+              <div class="chips" role="group" aria-label="What is the other player on table 6 playing?">
+                <button type="button" aria-pressed="false">Aggro</button><button type="button" aria-pressed="false">Combo</button><button type="button" aria-pressed="false">Control</button>
+              </div>
+              <p class="by" data-by aria-live="polite">Nobody yet. Your turn: what are they on?</p>
+            </article>
+          </div>
+        </div>
+      </div>
+      <figure class="room__end" data-in>
+        <div class="shot tilt"><img src="assets/shots/scout_br.webp" width="1080" height="350" loading="lazy" alt="Scout's top 8 bracket, every player with the deck the team logged for them."></div>
+        <figcaption>By the top 8, the bracket already knows who plays what. Demo event.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 4 · Sealed: three builds, pick one -->
+  <section id="pool" class="sec pool" data-stop-section="pool">
+    <div class="wrap split">
+      <div class="tool" data-in>
+        <h2 class="loud head">Pool open.</h2>
+        <p class="tool__id"><span class="no" aria-hidden="true">SE</span><span class="loud tool__name">Sealed</span></p>
+        <p class="tool__line">One pool, every build, argued in the open.</p>
+        <p class="tool__body">Lay the pool out once. Every build your team tries sits next to the others, with the reasons, until you register one.</p>
+        <a class="btn" href="https://bassiuz.github.io/sealed-web.decks.pro/"><span>Open Sealed</span></a>
+      </div>
+
+      <div class="builds" data-in>
+        <p class="builds__cap">Demo pool · 84 cards · three builds</p>
+        <div class="tabs" role="tablist" aria-label="Builds">
+          <button type="button" role="tab" aria-selected="true" data-b="0"><span class="loud">A</span>White-blue fliers</button>
+          <button type="button" role="tab" aria-selected="false" data-b="1"><span class="loud">B</span>Black-red removal</button>
+          <button type="button" role="tab" aria-selected="false" data-b="2"><span class="loud">C</span>Green-white splash</button>
+        </div>
+        <div class="build" role="tabpanel">
+          <div class="curve" aria-label="Creatures by mana value">
+            <div><span style="--n:1"></span><i>1</i></div><div><span style="--n:4"></span><i>2</i></div><div><span style="--n:5"></span><i>3</i></div>
+            <div><span style="--n:3"></span><i>4</i></div><div><span style="--n:2"></span><i>5</i></div><div><span style="--n:1"></span><i>6+</i></div>
+          </div>
+          <dl class="build__stats"><div><dt>Creatures</dt><dd data-s="cr">16</dd></div><div><dt>Removal</dt><dd data-s="rm">4</dd></div><div><dt>Lands</dt><dd data-s="ld">17</dd></div></dl>
+          <p class="build__say"><b data-s="who">Tim</b> <span data-s="say">A beats their fliers. B does not.</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5 · RCQ Locator: how far will you drive -->
+  <section id="rcq" class="sec rcq" data-stop-section="rcq">
+    <div class="wrap split">
+      <div class="tool" data-in>
+        <h2 class="loud head">Next weekend.</h2>
+        <p class="tool__id"><span class="no" aria-hidden="true">RQ</span><span class="loud tool__name">RCQ Locator</span></p>
+        <p class="tool__line">The qualifier calendar for the Benelux and western Germany.</p>
+        <p class="tool__body">Every qualifier within driving distance on one calendar, so the next weekend is planned before this one is over.</p>
+        <a class="btn" href="https://bassiuz.github.io/spicerack-web.decks.pro/"><span>Open RCQ Locator</span></a>
+      </div>
+      <div class="drive" data-in>
+        <label class="drive__q" for="km">How far will you drive from Utrecht? <b><output id="km-out" for="km">150</output> km</b></label>
+        <input id="km" class="drive__range" type="range" min="30" max="300" step="10" value="150">
+        <p class="drive__n"><b data-n>3</b> qualifiers in reach · demo calendar</p>
+        <ul class="rcqs">
+          <li data-km="10"><time>Sat 6 Dec</time><span>Utrecht</span><em>Standard</em><i>10 km</i></li>
+          <li data-km="90"><time>Sun 7 Dec</time><span>Eindhoven</span><em>Modern</em><i>90 km</i></li>
+          <li data-km="150"><time>Sun 7 Dec</time><span>Antwerp</span><em>Pioneer</em><i>150 km</i></li>
+          <li data-km="200"><time>Sat 13 Dec</time><span>Ghent</span><em>Standard</em><i>200 km</i></li>
+          <li data-km="230"><time>Sat 13 Dec</time><span>Düsseldorf</span><em>Modern</em><i>230 km</i></li>
+          <li data-km="260"><time>Sun 14 Dec</time><span>Cologne</span><em>Sealed</em><i>260 km</i></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6 · Fantasy Draft: draft three -->
+  <section id="sunday" class="sec sunday" data-stop-section="sunday">
+    <div class="wrap split">
+      <div class="tool" data-in>
+        <h2 class="loud head">Sunday.</h2>
+        <p class="tool__id"><span class="no" aria-hidden="true">FD</span><span class="loud tool__name">Fantasy Draft</span></p>
+        <p class="tool__line">Draft the pros, score the weekend.</p>
+        <p class="tool__body">Pick the players you think go deep and watch your picks score as the rounds come in.</p>
+        <a class="btn" href="https://bassiuz.github.io/mtg-fantasy-draft-web.decks.pro/"><span>Open Fantasy Draft</span></a>
+      </div>
+      <div class="draft" data-in>
+        <p class="draft__q"><b data-left>Pick three</b> from the demo top 8.</p>
+        <ul class="pros">
+          <li><button type="button" aria-pressed="false" data-pts="31"><span class="loud">1</span>Matthijs<small>Boros Energy</small></button></li>
+          <li><button type="button" aria-pressed="false" data-pts="12"><span class="loud">2</span>Brian<small>Amulet Titan</small></button></li>
+          <li><button type="button" aria-pressed="false" data-pts="18"><span class="loud">3</span>Danny<small>Living End</small></button></li>
+          <li><button type="button" aria-pressed="false" data-pts="24"><span class="loud">4</span>Thomas<small>Yawgmoth</small></button></li>
+          <li><button type="button" aria-pressed="false" data-pts="6"><span class="loud">5</span>Finn<small>Tron</small></button></li>
+          <li><button type="button" aria-pressed="false" data-pts="9"><span class="loud">6</span>Wilson<small>Rhinos</small></button></li>
+          <li><button type="button" aria-pressed="false" data-pts="15"><span class="loud">7</span>Raven<small>Domain Zoo</small></button></li>
+          <li><button type="button" aria-pressed="false" data-pts="7"><span class="loud">8</span>Francesco<small>Izzet Murktide</small></button></li>
+        </ul>
+        <div class="draft__score" aria-live="polite">
+          <p class="loud" data-score></p>
+          <button type="button" class="draft__again" hidden>Draft again</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Close -->
+  <section class="sec next">
+    <div class="wrap">
+      <h2 class="loud next__t" data-in>Six tools. One job each.</h2>
+      <p class="tool__line" data-in>All free. Pick one and go.</p>
+      <ol class="grid" data-in>
+        <li><a href="https://bassiuz.github.io/sideboard-web.decks.pro/"><span class="no" aria-hidden="true">SB</span><b>Sideboard</b><small>The matchup sheet</small></a></li>
+        <li><a href="https://bassiuz.github.io/can-i-draw-web.decks.pro/"><span class="no" aria-hidden="true">CD</span><b>Can I Draw?</b><small>Last-round maths</small></a></li>
+        <li><a href="https://bassiuz.github.io/mtg-scout-web.decks.pro/"><span class="no" aria-hidden="true">SC</span><b>Scout</b><small>Log the room</small></a></li>
+        <li><a href="https://bassiuz.github.io/sealed-web.decks.pro/"><span class="no" aria-hidden="true">SE</span><b>Sealed</b><small>Build the pool</small></a></li>
+        <li><a href="https://bassiuz.github.io/spicerack-web.decks.pro/"><span class="no" aria-hidden="true">RQ</span><b>RCQ Locator</b><small>Find a qualifier</small></a></li>
+        <li><a href="https://bassiuz.github.io/mtg-fantasy-draft-web.decks.pro/"><span class="no" aria-hidden="true">FD</span><b>Fantasy Draft</b><small>Draft the pros</small></a></li>
+      </ol>
+      <div class="next__go" data-in><a class="btn" href="tools/"><span>See all tools</span></a></div>
+      <footer class="foot">
+        <img src="assets/logo/horizontal.svg" data-night="assets/logo/horizontal-on-navy.svg" width="120" height="34" alt="decks.pro">
+        <p>Free, kept running by donations. Built in the room, by players.</p>
+        <p>Not affiliated with any game publisher.</p>
+      </footer>
+    </div>
+  </section>
+
+</main>
+
+<script src="site.js"></script>
+</body>
+</html>
