@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The six tools · decks.pro</title>
+<meta name="description" content="Six small, free tools for competitive card players. Pick one and go.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="../assets/logo/symbol.svg" type="image/svg+xml">
+<script src="../theme.js"></script>
+<link rel="stylesheet" href="../site.css">
+<style>
+  .tools { padding: calc(var(--bar-h) + clamp(2rem, 6vh, 4rem)) var(--sc-gutter) 3rem; max-width: 80rem; margin: 0 auto; }
+  .tools__t { font-size: clamp(3.5rem, 7vw, 6.5rem); }
+  .tools > .tool__line { max-width: none; }
+  .plates { list-style: none; padding: 0; margin: clamp(2rem, 6vh, 3.5rem) 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 22rem), 1fr)); gap: 1.25rem; }
+  .plate {
+    display: flex; flex-direction: column; height: 100%; box-sizing: border-box;
+    padding: 1.75rem 1.75rem 1.5rem; border-radius: 16px;
+    background: var(--plate); box-shadow: var(--sc-e2), inset 0 0 0 1px color-mix(in oklab, var(--ink) 6%, transparent);
+    color: var(--ink); text-decoration: none;
+    transition: transform 160ms var(--sc-ease-out), box-shadow 160ms var(--sc-ease-out);
+  }
+  @media (hover: hover) and (pointer: fine) { .plate:hover { transform: translateY(-3px); box-shadow: var(--sc-e3); } }
+  .plate:active { transform: scale(.99); }
+  .plate .tool__line { font-size: 1.2rem; }
+  .plate .tool__body { flex: 1; }
+  .plate .addr { margin-top: 1.25rem; text-decoration: underline; text-decoration-thickness: 2px; text-decoration-color: var(--orange); text-underline-offset: .3em; }
+</style>
+<!-- Umami: cookieless analytics on lifebase; only counts the live domain -->
+<script defer src="https://stats.basdevaan.nl/s.js" data-website-id="92a771c7-8f93-4465-bdc3-8bf7a1602765" data-domains="decks.pro,www.decks.pro"></script>
+</head>
+<body>
+
+<header class="bar">
+  <a class="bar__home" href="../" aria-label="decks.pro, back to the story">
+    <img class="bar__logo" src="../assets/logo/horizontal.svg" data-night="../assets/logo/horizontal-on-navy.svg" width="148" height="42" alt="decks.pro">
+    <img class="bar__symbol" src="../assets/logo/symbol.svg" data-night="../assets/logo/symbol-on-navy.svg" width="40" height="40" alt="">
+  </a>
+</header>
+
+<main class="tools">
+  <h1 class="loud tools__t">Six tools.</h1>
+  <p class="tool__line">One job each, all free. Pick one and go.</p>
+
+  <ul class="plates">
+    <li><a class="plate" href="https://side.decks.pro/">
+      <p class="tool__id"><span class="no">1</span><span class="loud tool__name">Sideboard</span></p>
+      <p class="tool__line">The plan for every matchup, on one printed sheet.</p>
+      <p class="tool__body">In and out for each matchup, on the play and on the draw. Print it and put it in the deck box.</p>
+      <span class="addr">Open Sideboard</span>
+    </a></li>
+    <li><a class="plate" href="https://canidraw.decks.pro/">
+      <p class="tool__id"><span class="no">2</span><span class="loud tool__name">Can I Draw?</span></p>
+      <p class="tool__line">Last-round maths from a screenshot of the standings.</p>
+      <p class="tool__body">Before the last round: does a draw get you into the top 8, or do you have to play it out?</p>
+      <span class="addr">Open Can I Draw?</span>
+    </a></li>
+    <li><a class="plate" href="https://scout.decks.pro/">
+      <p class="tool__id"><span class="no">3</span><span class="loud tool__name">Scout</span></p>
+      <p class="tool__line">The field, logged by your team as it walks the room.</p>
+      <p class="tool__body">Your team logs who plays what at every table. By the top 8, the bracket already knows.</p>
+      <span class="addr">Open Scout</span>
+    </a></li>
+    <li><a class="plate" href="https://sealed.decks.pro/">
+      <p class="tool__id"><span class="no">4</span><span class="loud tool__name">Sealed</span></p>
+      <p class="tool__line">One pool, every build, argued in the open.</p>
+      <p class="tool__body">Lay the pool out once. Every build your team tries sits next to the others, with the reasons.</p>
+      <span class="addr">Open Sealed</span>
+    </a></li>
+    <li><a class="plate" href="https://bassiuz.github.io/spicerack-web.decks.pro/">
+      <p class="tool__id"><span class="no">5</span><span class="loud tool__name">RCQ Locator</span></p>
+      <p class="tool__line">The qualifier calendar for the Benelux and western Germany.</p>
+      <p class="tool__body">Every qualifier within driving distance on one calendar.</p>
+      <span class="addr">Open RCQ Locator</span>
+    </a></li>
+    <li><a class="plate" href="https://fantasy.decks.pro/">
+      <p class="tool__id"><span class="no">6</span><span class="loud tool__name">Fantasy Draft</span></p>
+      <p class="tool__line">Draft the pros, score the weekend.</p>
+      <p class="tool__body">Pick the players you think go deep and watch your picks score as the rounds come in.</p>
+      <span class="addr">Open Fantasy Draft</span>
+    </a></li>
+  </ul>
+
+  <footer class="foot">
+    <img src="../assets/logo/horizontal.svg" data-night="../assets/logo/horizontal-on-navy.svg" width="120" height="34" alt="decks.pro">
+    <p>Free, kept running by donations. Built in the room, by players.</p>
+    <p>Not affiliated with any game publisher.</p>
+  </footer>
+</main>
+
+</body>
+</html>
