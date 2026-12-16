@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Not here · decks.pro</title>
+<meta name="robots" content="noindex">
+<script>
+  // GitHub Pages serves this for any unknown path. Send the visitor to the homepage:
+  // /decks.pro-web/ on github.io, / once a custom domain is set.
+  var seg = location.pathname.split('/')[1];
+  location.replace(location.hostname.endsWith('github.io') && seg ? '/' + seg + '/' : '/');
+</script>
+</head>
+<body>
+<p>This page does not exist. <a href="/decks.pro-web/">Go to decks.pro</a>.</p>
+</body>
+</html>
